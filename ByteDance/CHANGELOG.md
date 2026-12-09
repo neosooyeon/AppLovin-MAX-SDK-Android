@@ -1,5 +1,20 @@
 # Changelog
 
+## 8.5.0.2.0
+* Certified with ByteDance SDK 8.5.0.2.
+
+## 8.4.0.8.0
+* Certified with ByteDance SDK 8.4.0.8.
+
+## 8.4.0.6.0
+* Certified with ByteDance SDK 8.4.0.6.
+
+## 8.4.0.5.0
+* Certified with ByteDance SDK 8.4.0.5.
+
+## 8.3.0.5.0
+* Certified with ByteDance SDK 8.3.0.5.
+
 ## 8.3.0.4.1
 * Remove ProGuard rules since they are included in ByteDance's libraries.
 

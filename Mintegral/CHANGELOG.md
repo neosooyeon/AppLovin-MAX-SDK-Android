@@ -1,5 +1,14 @@
 # Changelog
 
+## 17.2.31.0
+* Certified with Mintegral SDK 17.2.31.
+
+## 17.2.21.0
+* Certified with Mintegral SDK 17.2.21.
+
+## 17.2.11.0
+* Certified with Mintegral SDK 17.2.11.
+
 ## 17.1.91.0
 * Certified with Mintegral SDK 17.1.91.
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 7.8.1.0
+* Certified with Vungle SDK 7.8.1.
+
+## 7.8.0.0
+* Certified with Vungle SDK 7.8.0.
+
+## 7.7.9.1
+* Fixed an issue where native ad impressions were not being confirmed in React Native.
+
 ## 7.7.9.0
 * Certified with Vungle SDK 7.7.9.
 
